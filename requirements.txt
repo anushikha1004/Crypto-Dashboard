@@ -1,0 +1,8 @@
+
+
+fastapi[standard]
+uvicorn[standard]
+httpx
+jinja2
+aiosqlite
+python-multipart

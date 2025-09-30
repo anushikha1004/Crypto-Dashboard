@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Crypto Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .data-card { border: 1px solid #ccc; padding: 15px; margin-bottom: 10px; border-radius: 5px; }
+        .data-card h3 { margin-top: 0; }
+        .real-time-price { font-size: 1.2em; font-weight: bold; color: green; }
+    </style>
+</head>
+<body>
+    <h1>Simple Crypto Dashboard</h1>
+    
+    <h2>Latest Prices (Real-Time via WebSocket)</h2>
+    <div id="price-data-ws">Connecting...</div> <hr>
+
+    <h2>DeFi TVL Lookup</h2>
+    <div id="tvl-result" class="data-card" style="display:none;"></div>
+
+    <script>
+        const wsUrl = "{{ ws_url }}";
+        const priceDataContainer = document.getElementById('price-data-ws');
+
+        //WebSocket Connection
+         function connectWebSocket() {
+            const socket = new WebSocket(wsUrl);
+            socket.onopen = function() {
+                priceDataContainer.innerHTML = 'Connected to real-time feed.';
+            };
+
+            socket.onmessage = function(event) {
+                const data = JSON.parse(event.data);
+                
+                let htmlContent = '';
+                for (const symbol in data) {
+                    const priceInfo = data[symbol];
+                    const price = priceInfo.price_usd;
+                    const timestamp = priceInfo.timestamp ? new Date(priceInfo.timestamp * 1000).toLocaleTimeString() : 'N/A';
+                    const source = priceInfo.source || 'N/A';
+                    
+                    if (price !== 'N/A') {
+                         const formattedPrice = parseFloat(price).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 4 });
+                         
+                         htmlContent += `
+                            <div class="data-card">
+                                <h3>${symbol}</h3>
+                                <p>Price: <span class="real-time-price">$${formattedPrice}</span></p>
+                                <p><small>Last Update: ${timestamp} (${source})</small></p>
+                            </div>
+                        `;
+                    } else {
+                        htmlContent += `<p>Error fetching ${symbol}: ${priceInfo.error}</p>`;
+                    }
+                }
+                
+                priceDataContainer.innerHTML = htmlContent;
+            };
+
+            socket.onclose = function(event) {
+                priceDataContainer.innerHTML = 'Disconnected. Attempting to reconnect in 5 seconds...';
+                console.warn('WebSocket closed. Code:', event.code, 'Reason:', event.reason);
+                setTimeout(connectWebSocket, 5000); 
+            };
+
+            socket.onerror = function(error) {
+                console.error('WebSocket Error:', error);
+                socket.close(); 
+            };
+        }
+
+        // Start the WebSocket connection
+        connectWebSocket();
+        document.getElementById('tvl-form').addEventListener('submit', async function(event) {
+            event.preventDefault();
+            const protocolName = document.getElementById('protocol-name').value;
+            const resultDiv = document.getElementById('tvl-result');
+            resultDiv.style.display = 'block';
+            resultDiv.innerHTML = `<h3>Fetching TVL for ${protocolName}...</h3>`;
+
+            try {
+                const response = await fetch(`/tvl/${protocolName}`);
+                const data = await response.json();
+                
+                if (response.status !== 200) {
+                     throw new Error(data.detail || 'Unknown API error');
+                }
+
+                resultDiv.innerHTML = `
+                    <h3>Protocol: ${data.protocol}</h3>
+                    <p><strong>TVL:</strong> $${parseFloat(data.tvl_usd).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</p>
+                    <p>Status: ${data.description}</p>
+                `;
+            } catch (error) {
+                resultDiv.innerHTML = `
+                    <h3>Error</h3>
+                    <p>${error.message || 'An unknown error occurred'}</p>
+                `;
+            }
+        });
+
+    </script>
+</body>
+</html>
