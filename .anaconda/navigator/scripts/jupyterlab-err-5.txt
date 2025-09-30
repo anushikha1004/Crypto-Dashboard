@@ -1,0 +1,202 @@
+[I 2024-07-31 10:11:48.174 ServerApp] Extension package aext_assistant took 0.1283s to import
+[I 2024-07-31 10:11:48.187 ServerApp] ****************** ENVIRONMENT Environment.PRODUCTION ******************
+[I 2024-07-31 10:11:48.188 ServerApp] ****************** ENVIRONMENT Environment.PRODUCTION ******************
+[W 2024-07-31 10:11:48.208 ServerApp] A `_jupyter_server_extension_points` function was not found in jupyter_lsp. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[W 2024-07-31 10:11:48.217 ServerApp] A `_jupyter_server_extension_points` function was not found in notebook_shim. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2024-07-31 10:11:48.924 ServerApp] Extension package panel.io.jupyter_server_extension took 0.7062s to import
+[I 2024-07-31 10:11:48.924 ServerApp] aext_assistant | extension was successfully linked.
+[I 2024-07-31 10:11:48.924 ServerApp] aext_core | extension was successfully linked.
+[I 2024-07-31 10:11:48.924 ServerApp] aext_panels | extension was successfully linked.
+[I 2024-07-31 10:11:48.924 ServerApp] aext_share_notebook | extension was successfully linked.
+[I 2024-07-31 10:11:48.924 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2024-07-31 10:11:48.926 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2024-07-31 10:11:48.927 ServerApp] jupyterlab | extension was successfully linked.
+[I 2024-07-31 10:11:48.929 ServerApp] notebook | extension was successfully linked.
+[I 2024-07-31 10:11:49.126 ServerApp] notebook_shim | extension was successfully linked.
+[I 2024-07-31 10:11:49.127 ServerApp] panel.io.jupyter_server_extension | extension was successfully linked.
+[I 2024-07-31 10:11:49.152 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2024-07-31 10:11:49.153 ServerApp] Registered aext_assistant server extension
+[I 2024-07-31 10:11:49.153 ServerApp] aext_assistant | extension was successfully loaded.
+[I 2024-07-31 10:11:49.153 ServerApp] Registered aext_core server extension
+[I 2024-07-31 10:11:49.153 ServerApp] aext_core | extension was successfully loaded.
+[I 2024-07-31 10:11:49.153 ServerApp] Registered aext_panels server extension
+[I 2024-07-31 10:11:49.153 ServerApp] aext_panels | extension was successfully loaded.
+[I 2024-07-31 10:11:49.153 ServerApp] Registered aext_share_notebook_server server extension
+[I 2024-07-31 10:11:49.153 ServerApp] aext_share_notebook | extension was successfully loaded.
+[I 2024-07-31 10:11:49.154 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2024-07-31 10:11:49.155 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2024-07-31 10:11:49.159 LabApp] JupyterLab extension loaded from /opt/anaconda3/lib/python3.12/site-packages/jupyterlab
+[I 2024-07-31 10:11:49.159 LabApp] JupyterLab application directory is /opt/anaconda3/share/jupyter/lab
+[I 2024-07-31 10:11:49.159 LabApp] Extension Manager is 'pypi'.
+[I 2024-07-31 10:11:49.160 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2024-07-31 10:11:49.162 ServerApp] notebook | extension was successfully loaded.
+[I 2024-07-31 10:11:49.162 ServerApp] panel.io.jupyter_server_extension | extension was successfully loaded.
+[I 2024-07-31 10:11:49.162 ServerApp] The port 8888 is already in use, trying another port.
+[I 2024-07-31 10:11:49.163 ServerApp] The port 8889 is already in use, trying another port.
+[I 2024-07-31 10:11:49.163 ServerApp] The port 8890 is already in use, trying another port.
+[I 2024-07-31 10:11:49.163 ServerApp] The port 8891 is already in use, trying another port.
+[I 2024-07-31 10:11:49.164 ServerApp] Serving notebooks from local directory: /Users/dhwanitupadhyay
+[I 2024-07-31 10:11:49.164 ServerApp] Jupyter Server 2.14.1 is running at:
+[I 2024-07-31 10:11:49.164 ServerApp] http://localhost:8892/lab?token=645e9c6792ce69877e44e3d84a3ed1f61d344bcd4ed65473
+[I 2024-07-31 10:11:49.164 ServerApp]     http://127.0.0.1:8892/lab?token=645e9c6792ce69877e44e3d84a3ed1f61d344bcd4ed65473
+[I 2024-07-31 10:11:49.164 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2024-07-31 10:11:49.165 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:///Users/dhwanitupadhyay/Library/Jupyter/runtime/jpserver-55440-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8892/lab?token=645e9c6792ce69877e44e3d84a3ed1f61d344bcd4ed65473
+        http://127.0.0.1:8892/lab?token=645e9c6792ce69877e44e3d84a3ed1f61d344bcd4ed65473
+[I 2024-07-31 10:11:49.184 ServerApp] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyright, python-language-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[W 2024-07-31 10:11:52.649 LabApp] Could not determine jupyterlab build status without nodejs
+[W 2024-07-31 10:11:52.801 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-07-31 10:11:52.804 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1722417112722 (9aeac92c1a594d718f6360e86e3e44db@::1) 80.01ms referer=http://localhost:8892/lab
+[W 2024-07-31 10:11:53.124 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[W 2024-07-31 10:11:53.135 ServerApp] Notebook Downloads/diabetes/Diabetes Prediction.ipynb is not trusted
+[I 2024-07-31 10:11:53.642 ServerApp] Kernel started: 087772c5-baa4-4b38-a5de-fc3deeb75173
+[I 2024-07-31 10:11:53.647 ServerApp] Kernel started: 7c21d1d0-c770-40a6-9112-921ecbeb39f0
+[E 2024-07-31 10:11:53.653 ServerApp] Uncaught exception GET /api/kernels?1722417113646 (::1)
+    HTTPServerRequest(protocol='http', host='localhost:8892', method='GET', uri='/api/kernels?1722417113646', version='HTTP/1.1', remote_ip='::1')
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 632, in get
+        value = obj._trait_values[self.name]
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+    KeyError: 'last_activity'
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/services/kernels/handlers.py", line 41, in get
+        kernels = await ensure_async(km.list_kernels())
+                                     ^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/services/kernels/kernelmanager.py", line 521, in list_kernels
+        model = self.kernel_model(kernel_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/services/kernels/kernelmanager.py", line 507, in kernel_model
+        "last_activity": isoformat(kernel.last_activity),
+                                   ^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 687, in __get__
+        return t.cast(G, self.get(obj, cls))  # the G should encode the Optional
+                         ^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 649, in get
+        value = self._validate(obj, default)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 722, in _validate
+        value = self.validate(obj, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 2311, in validate
+        self.error(obj, value)
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 831, in error
+        raise TraitError(e)
+    traitlets.traitlets.TraitError: The 'last_activity' trait of a ServerKernelManager instance expected a datetime, not the NoneType None.
+[W 2024-07-31 10:11:53.660 ServerApp] wrote error: 'Unhandled error'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 632, in get
+        value = obj._trait_values[self.name]
+                ~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+    KeyError: 'last_activity'
+    
+    During handling of the above exception, another exception occurred:
+    
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/auth/decorator.py", line 73, in inner
+        return await out
+               ^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/services/kernels/handlers.py", line 41, in get
+        kernels = await ensure_async(km.list_kernels())
+                                     ^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/services/kernels/kernelmanager.py", line 521, in list_kernels
+        model = self.kernel_model(kernel_id)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/jupyter_server/services/kernels/kernelmanager.py", line 507, in kernel_model
+        "last_activity": isoformat(kernel.last_activity),
+                                   ^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 687, in __get__
+        return t.cast(G, self.get(obj, cls))  # the G should encode the Optional
+                         ^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 649, in get
+        value = self._validate(obj, default)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 722, in _validate
+        value = self.validate(obj, value)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 2311, in validate
+        self.error(obj, value)
+      File "/opt/anaconda3/lib/python3.12/site-packages/traitlets/traitlets.py", line 831, in error
+        raise TraitError(e)
+    traitlets.traitlets.TraitError: The 'last_activity' trait of a ServerKernelManager instance expected a datetime, not the NoneType None.
+[E 2024-07-31 10:11:53.660 ServerApp] {
+      "Host": "localhost:8892",
+      "Accept": "*/*",
+      "Referer": "http://localhost:8892/lab?",
+      "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.5 Safari/605.1.15"
+    }
+[E 2024-07-31 10:11:53.661 ServerApp] 500 GET /api/kernels?1722417113646 (9aeac92c1a594d718f6360e86e3e44db@::1) 9.96ms referer=http://localhost:8892/lab?
+[I 2024-07-31 10:11:53.662 ServerApp] Kernel started: 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - to python to disable frozen modules.
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[I 2024-07-31 10:11:54.052 ServerApp] Connecting to kernel 7c21d1d0-c770-40a6-9112-921ecbeb39f0.
+[I 2024-07-31 10:11:54.053 ServerApp] Connecting to kernel 087772c5-baa4-4b38-a5de-fc3deeb75173.
+[I 2024-07-31 10:11:54.165 ServerApp] Connecting to kernel 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af.
+[I 2024-08-03 13:45:16.281 ServerApp] Starting buffering for 087772c5-baa4-4b38-a5de-fc3deeb75173:fe72af54-d86f-4de0-8a13-30ef4e59418d
+[I 2024-08-03 13:45:16.290 ServerApp] Starting buffering for 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af:3fa4ca4c-a359-4184-a74a-c1418a3d2ea5
+[I 2024-08-03 13:45:16.291 ServerApp] Starting buffering for 7c21d1d0-c770-40a6-9112-921ecbeb39f0:b83adba9-d74b-4bc6-9839-b9e0e7b181ff
+[W 2024-08-08 11:41:53.289 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-08 11:41:53.353 ServerApp] Connecting to kernel 087772c5-baa4-4b38-a5de-fc3deeb75173.
+[I 2024-08-08 11:41:53.370 ServerApp] Connecting to kernel 7c21d1d0-c770-40a6-9112-921ecbeb39f0.
+[I 2024-08-08 11:41:53.373 ServerApp] Connecting to kernel 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af.
+[W 2024-08-08 11:41:53.462 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-08 11:41:53.474 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723113713360 (9aeac92c1a594d718f6360e86e3e44db@::1) 94.06ms referer=http://localhost:8892/lab?
+[I 2024-08-08 11:41:53.617 ServerApp] Starting buffering for 087772c5-baa4-4b38-a5de-fc3deeb75173:80666428-9694-4308-bb06-96db1a992fb2
+[I 2024-08-08 11:41:53.621 ServerApp] Starting buffering for 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af:19f59572-b6e7-4fb1-9d3d-b07b897e5ebd
+[I 2024-08-08 11:41:53.621 ServerApp] Starting buffering for 7c21d1d0-c770-40a6-9112-921ecbeb39f0:d14fe608-7022-4d4d-ab3a-143454ebfdd8
+[W 2024-08-08 11:41:53.915 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-08 11:41:54.406 ServerApp] Connecting to kernel 7c21d1d0-c770-40a6-9112-921ecbeb39f0.
+[I 2024-08-08 11:41:54.413 ServerApp] Connecting to kernel 087772c5-baa4-4b38-a5de-fc3deeb75173.
+[I 2024-08-08 11:41:54.414 ServerApp] Connecting to kernel 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af.
+[I 2024-08-08 14:32:41.718 ServerApp] Starting buffering for 087772c5-baa4-4b38-a5de-fc3deeb75173:cc169ceb-df15-4d95-88df-f4e6f4f46be7
+[I 2024-08-08 14:32:41.734 ServerApp] Starting buffering for 7c21d1d0-c770-40a6-9112-921ecbeb39f0:19a0fd06-a334-4ee2-84b3-c482849d6c8e
+[I 2024-08-08 14:32:41.735 ServerApp] Starting buffering for 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af:5e79b5c5-1d3e-4dfe-9004-78cf3f8aa784
+[C 2024-08-22 10:31:04.780 ServerApp] received signal 15, stopping
+[I 2024-08-22 10:31:05.249 ServerApp] Shutting down 10 extensions
+[I 2024-08-22 10:31:05.291 ServerApp] Shutting down 3 kernels
+[I 2024-08-22 10:31:05.650 ServerApp] Kernel shutdown: 7c21d1d0-c770-40a6-9112-921ecbeb39f0
+[I 2024-08-22 10:31:06.090 ServerApp] Kernel shutdown: 087772c5-baa4-4b38-a5de-fc3deeb75173
+[I 2024-08-22 10:31:06.153 ServerApp] Kernel shutdown: 6d0bceaf-e5f6-46e6-8bd4-0ae45afa13af

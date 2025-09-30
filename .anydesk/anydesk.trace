@@ -1,0 +1,243 @@
+ * * * * * * * * * * * * * * * * * *
+   info 2024-04-18 21:42:44.307      front   main   8619 664962                                  main - * AnyDesk MAC Startup *
+   info 2024-04-18 21:42:44.307      front   main   8619 664962                                  main - * Version 8.0.1 (release/mac_8.0.x 6a1884c691284accdb82bf628a1ef0eb65aaf3c4)
+   info 2024-04-18 21:42:44.307      front   main   8619 664962                                  main - * Build 20240312125731
+   info 2024-04-18 21:42:44.307      front   main   8619 664962                                  main - * Prefix ad
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - * OS Version 14.3.1 (Build 23D60)
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - * Arch arm64
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - * Launch path /private/var/folders/bx/800hrwk908z_rmggbnl2gv1w0000gn/T/AppTranslocation/79703C90-4D8B-42DD-88A3-486A58763756/d/AnyDesk.app
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - * Copyright (C) AnyDesk Software GmbH *
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - 
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - ppid: 1 uid: 501
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - process maxfiles 256 : -1
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                                  main - raising RLIMIT_NOFILE to 10240
+   info 2024-04-18 21:42:44.310      front   main   8619 664962                         impl_selector - using neon
+  error 2024-04-18 21:42:44.410      front   main   8619 664962         mac_app.helper_tool_interface - No bundle.
+   info 2024-04-18 21:42:44.410      front   main   8619 664962                   fiber.ipc_namespace - Global: no
+   info 2024-04-18 21:42:44.410      front   main   8619 664962                           AppDelegate - Starting a local service.
+warning 2024-04-18 21:42:44.411      front   main   8619 664962                   fiber.ipc_namespace - Local namespace without service.
+ * * * * * * * * * * * * * * * * * *
+   info 2024-04-18 21:42:44.420       lsvc   main   8620 665031                                  main - * AnyDesk MAC Startup *
+   info 2024-04-18 21:42:44.420       lsvc   main   8620 665031                                  main - * Version 8.0.1 (release/mac_8.0.x 6a1884c691284accdb82bf628a1ef0eb65aaf3c4)
+   info 2024-04-18 21:42:44.420       lsvc   main   8620 665031                                  main - * Build 20240312125731
+   info 2024-04-18 21:42:44.420       lsvc   main   8620 665031                                  main - * Prefix ad
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - * OS Version 14.3.1 (Build 23D60)
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - * Arch arm64
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - * Launch path /var/folders/bx/800hrwk908z_rmggbnl2gv1w0000gn/T/AppTranslocation/79703C90-4D8B-42DD-88A3-486A58763756/d/AnyDesk.app
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - * Copyright (C) AnyDesk Software GmbH *
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - 
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - ppid: 8619 uid: 501
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                                  main - process maxfiles 10240 : -1
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                         impl_selector - using neon
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                       app.common_path - initialized user = /Users/dhwanitupadhyay/.anydesk, system = /Users/dhwanitupadhyay/.anydesk
+warning 2024-04-18 21:42:44.422       lsvc   main   8620 665031                       app.common_path - Can't symlink /Users/dhwanitupadhyay/Movies/anydesk (0)
+   info 2024-04-18 21:42:44.422       lsvc   main   8620 665031                      main.run_service - Starting local service.
+   info 2024-04-18 21:42:44.423       lsvc   main   8620 665031          base.data.config_application - Adding GPO defaults layer.
+   info 2024-04-18 21:42:44.423       lsvc   main   8620 665031                               app.mdm - Loaded 0/648 MDM defaults.
+   info 2024-04-18 21:42:44.423       lsvc   main   8620 665031          base.data.config_application - Adding GPO overrides layer.
+   info 2024-04-18 21:42:44.423       lsvc   main   8620 665031                               app.mdm - Loaded 0/648 MDM overrides.
+   info 2024-04-18 21:42:44.424       lsvc   main   8620 665031            permission_profile_manager - Migrating V0 -> V1
+   info 2024-04-18 21:42:44.425       lsvc   main   8620 665031                       fiber.scheduler - Spawning root fiber 1.
+   info 2024-04-18 21:42:44.425       lsvc   main   8620 665031                       fiber.scheduler - Scheduler started.
+   info 2024-04-18 21:42:44.425       lsvc   main   8620 665031    1                      app.service - Opening the IPC namespace.
+   info 2024-04-18 21:42:44.425       lsvc   main   8620 665031    1              fiber.ipc_namespace - Global: no
+   info 2024-04-18 21:42:44.425       lsvc   main   8620 665031    1                      app.service - Logging into the IPC namespace.
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 2 (parent: 1).
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 3 'notifications' (parent: 1).
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 4 (parent: 1).
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 5 'license_adapter' (parent: 1).
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1                      app.service - Starting to supervise the IPC namespace.
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1                      app.service - Starting the connector.
+   info 2024-04-18 21:42:44.426       lsvc   main   8620 665031    1            anynet.connection_mgr - Generating a new certificate and key.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1            anynet.connection_mgr - 3 CA certificate(s) loaded.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning root fiber 6 'connection_mgr'.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning root fiber 7 'main_relay_conn'.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning root fiber 8 'tcp_acceptor'.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning root fiber 9 'tcp_acceptor'.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                      app.service - Setting up the listen sockets.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning root fiber 10.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1                      app.service - Service startup completed.
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1            app.discovery_manager - Updated Discovery settings: repeat interval (1000), repeat limit (10), buffer interval (5000), port range (3)
+   info 2024-04-18 21:42:44.509       lsvc   main   8620 665031    1            app.discovery_manager - Starting Discovery.
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    1                   ad.wol_service - Starting WOL service.
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 11 'wol_service' (parent: 1).
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 12 'invitation_service' (parent: 1).
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 13 'ancl' (parent: 1).
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 14 'quiver_anynet_service' (parent: 1).
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    1                      app.service - Waiting for messages.
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    6            anynet.connection_mgr - Starting connection manager fiber.
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    7           anynet.main_relay_conn - Starting main relay connection.
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    7                  fiber.scheduler - Spawning child fiber 15 'relay_connector' (parent: 7 'main_relay_conn').
+   info 2024-04-18 21:42:44.510       lsvc   main   8620 665031    8              anynet.tcp_acceptor - Listening on TCP port 7070 with IPv4.
+   info 2024-04-18 21:42:44.511       lsvc   main   8620 665031    9              anynet.tcp_acceptor - Listening on TCP port 7070 with IPv6.
+   info 2024-04-18 21:42:44.511       lsvc   main   8620 665031   10                anynet.any_socket - Listen fiber started.
+   info 2024-04-18 21:42:44.511       lsvc   main   8620 665031   11                      anynet.conn - Request before connect. Queueing.
+   info 2024-04-18 21:42:44.511       lsvc   main   8620 665031   15           anynet.relay_connector - Relay connector started.
+   info 2024-04-18 21:42:44.511       lsvc   main   8620 665031   15           anynet.relay_connector - Start proxy search.
+   info 2024-04-18 21:42:44.512       lsvc   main   8620 665031   15           anynet.relay_connector - Connecting to relay boot.net.anydesk.com (1/1)
+   info 2024-04-18 21:42:44.512       lsvc   main   8620 665031   15           anynet.relay_connector - Skipping connect method connect_proxy_443 (1/6) (no proxy found)
+   info 2024-04-18 21:42:44.512       lsvc   main   8620 665031   15           anynet.relay_connector - Skipping connect method connect_proxy_80 (2/6) (no proxy found)
+   info 2024-04-18 21:42:44.512       lsvc   main   8620 665031   15           anynet.relay_connector - Skipping connect method socks_proxy_443 (3/6) (no proxy found)
+   info 2024-04-18 21:42:44.512      front   main   8619 664962                       app.common_path - initialized user = /Users/dhwanitupadhyay/.anydesk, system = /Users/dhwanitupadhyay/.anydesk
+   info 2024-04-18 21:42:44.512      front   main   8619 664962                           AppDelegate - Starting frontend (6).
+   info 2024-04-18 21:42:44.513      front   main   8619 664962          base.data.config_application - Adding GPO defaults layer.
+   info 2024-04-18 21:42:44.513      front   main   8619 664962                               app.mdm - Loaded 0/648 MDM defaults.
+   info 2024-04-18 21:42:44.513      front   main   8619 664962          base.data.config_application - Adding GPO overrides layer.
+   info 2024-04-18 21:42:44.514      front   main   8619 664962                               app.mdm - Loaded 0/648 MDM overrides.
+   info 2024-04-18 21:42:44.514      front   main   8619 664962                           gui.gui_app - DPI scaling: 2.00 / 2.00
+   info 2024-04-18 21:42:44.514      front   main   8619 664962                           gui.gui_app - Using high-resolution bitmaps.
+warning 2024-04-18 21:42:44.514      front   main   8619 664962                          account_info - Could not read account info from config.
+warning 2024-04-18 21:42:44.514      front   main   8619 664962                          account_info - Could not read account info from config.
+   info 2024-04-18 21:42:44.514      front   main   8619 664962                       base.signal.hub - 4 threads.
+   info 2024-04-18 21:42:44.532       lsvc   main   8620 665031   15           anynet.relay_connector - Using IPv4: 57.128.101.74
+   info 2024-04-18 21:42:44.542      front   timr   8619 665038          base.signal.local.timer_impl - Initialized master timer.
+   info 2024-04-18 21:42:44.543      front   ctrl   8619 665040                      mac_app.frontend - Frontend startup.
+   info 2024-04-18 21:42:44.543      front   ctrl   8619 665040                      mac_app.frontend - Logging the frontend in.
+   info 2024-04-18 21:42:44.545       lsvc   main   8620 665031    1                      app.service - Process start: 8619 (frontend).
+   info 2024-04-18 21:42:44.545       lsvc   main   8620 665031    1           anynet.relay_connector - Short timeouts enabled.
+   info 2024-04-18 21:42:44.547       lsvc   main   8620 665031    1                      app.service - New IPC connection.
+   info 2024-04-18 21:42:44.547       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning child fiber 16 'ipc_connection' (parent: 1).
+   info 2024-04-18 21:42:44.547       lsvc   main   8620 665031   16                      app.service - Creating an IPC accept socket.
+warning 2024-04-18 21:42:44.547      front   ctrl   8619 665040                          account_info - Could not read account info from config.
+   info 2024-04-18 21:42:44.547       lsvc   main   8620 665031   16                      app.service - Connected to 8619 (frontend).
+   info 2024-04-18 21:42:44.547       lsvc   main   8620 665031   16                      app.service - Process login detected.
+   info 2024-04-18 21:42:44.547       lsvc   main   8620 665031   16                  fiber.scheduler - Spawning child fiber 17 'account_adapter' (parent: 16 'ipc_connection').
+warning 2024-04-18 21:42:44.547      front   wrk1   8619 665042                                   sif - Dropping out of date license response.
+   info 2024-04-18 21:42:44.548       lsvc   main   8620 665031   17                  account_adapter - Preparing quiver based account service for os-session 501
+   info 2024-04-18 21:42:44.548      front   wrk2   8619 665043                               app.mdm - Loaded 0/648 MDM overrides.
+   info 2024-04-18 21:42:44.548      front   wrk2   8619 665043                               app.mdm - Loaded 0/648 MDM defaults.
+   info 2024-04-18 21:42:44.554       lsvc   main   8620 665031   15                  fiber.scheduler - Spawning root fiber 18.
+warning 2024-04-18 21:42:44.555      front   ctrl   8619 665040                          account_info - Could not read account info from config.
+   info 2024-04-18 21:42:44.555       lsvc   main   8620 665031   17                      anynet.conn - Request before connect. Queueing.
+   info 2024-04-18 21:42:44.556      front   ctrl   8619 665040                     base.monitor_info - 1 active monitor(s) found.
+   info 2024-04-18 21:42:44.604       lsvc   main   8620 665031   15           anynet.relay_connector - Cipher: ECDHE-ECDSA-AES256-GCM-SHA384 TLSv1.2 Kx=ECDH Au=ECDSA Enc=AESGCM(256) Mac=AEAD
+   info 2024-04-18 21:42:44.604       lsvc   main   8620 665031   15                  fiber.scheduler - Spawning root fiber 19.
+   info 2024-04-18 21:42:44.604       lsvc   main   8620 665031   15                        handshake - Using protocol version 3.
+   info 2024-04-18 21:42:44.629      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.629      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.629      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.629      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.629      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.629      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.645      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.645      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:44.645      front   main   8619 664962                             url_query - append
+  error 2024-04-18 21:42:44.673      front   main   8619 664962         mac_app.helper_tool_interface - No bundle.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031                       fiber.scheduler - Fiber 15 'relay_connector' (parent: 7 'main_relay_conn') requested quit of fiber 19.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   19                      fiber.fiber - Received quit.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031                       fiber.scheduler - Fiber 19 terminated.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031                       fiber.scheduler - Fiber 15 'relay_connector' (parent: 7 'main_relay_conn') requested quit of fiber 18.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   18                      fiber.fiber - Received quit.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031                       fiber.scheduler - Fiber 18 terminated.
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   15           anynet.relay_connector - Connection terminated: anynet_invalid_zone
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   15           anynet.relay_connector - Received a new server list (4 servers)
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   15           anynet.relay_connector - Connecting to relay relay-79bdf984.net.anydesk.com (1/4)
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   15           anynet.relay_connector - Skipping connect method connect_proxy_443 (1/6) (no proxy found)
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   15           anynet.relay_connector - Skipping connect method connect_proxy_80 (2/6) (no proxy found)
+   info 2024-04-18 21:42:44.691       lsvc   main   8620 665031   15           anynet.relay_connector - Skipping connect method socks_proxy_443 (3/6) (no proxy found)
+   info 2024-04-18 21:42:44.717       lsvc   main   8620 665031   15           anynet.relay_connector - Using IPv4: 195.181.165.153
+   info 2024-04-18 21:42:44.724       lsvc   main   8620 665031   15                  fiber.scheduler - Spawning root fiber 20.
+   info 2024-04-18 21:42:44.754       lsvc   main   8620 665031   15           anynet.relay_connector - Cipher: ECDHE-ECDSA-AES256-GCM-SHA384 TLSv1.2 Kx=ECDH Au=ECDSA Enc=AESGCM(256) Mac=AEAD
+   info 2024-04-18 21:42:44.762       lsvc   main   8620 665031   15                  fiber.scheduler - Spawning root fiber 21.
+   info 2024-04-18 21:42:44.792       lsvc   main   8620 665031   15                        handshake - Using protocol version 3.
+   info 2024-04-18 21:42:44.890       lsvc   main   8620 665031   15           anynet.relay_connector - Connection established.
+   info 2024-04-18 21:42:44.890       lsvc   main   8620 665031   15           anynet.relay_connector - Relay connector stopped.
+   info 2024-04-18 21:42:44.890       lsvc   main   8620 665031                       fiber.scheduler - Fiber 15 'relay_connector' (parent: 7 'main_relay_conn') terminated.
+   info 2024-04-18 21:42:44.891       lsvc   main   8620 665031    7           anynet.main_relay_conn - Network ID: main
+   info 2024-04-18 21:42:44.892       lsvc   main   8620 665031    7                anynet.relay_conn - External address: 2.122.207.214:49336.
+   info 2024-04-18 21:42:44.892       lsvc   main   8620 665031    7           anynet.main_relay_conn - Reporting system information.
+   info 2024-04-18 21:42:44.892       lsvc   main   8620 665031    7           anynet.main_relay_conn - Main relay ID: 79bdf984
+   info 2024-04-18 21:42:44.969       lsvc   main   8620 665031    7           anynet.main_relay_conn - Detected 2 new networks.
+   info 2024-04-18 21:42:44.969       lsvc   main   8620 665031   14                   anynet_service - Relay connection state changed: Connected.
+   info 2024-04-18 21:42:44.970       lsvc   main   8620 665031    1                   monitoring_svc - Connected: 1
+   info 2024-04-18 21:42:44.970       lsvc   main   8620 665031    6            anynet.connection_mgr - Main relay connection established.
+   info 2024-04-18 21:42:44.970       lsvc   main   8620 665031    6            anynet.connection_mgr - New user data. Client-ID: 1694417156.
+   info 2024-04-18 21:42:44.978      front   wrk1   8619 665042                   anymessage.provider - CID changed. Requesting messages update.
+   info 2024-04-18 21:42:45.045       lsvc   main   8620 665031   17                      app.service - Account: 501; 
+  error 2024-04-18 21:42:45.045      front   wrk1   8619 665042                               account - Unexpected response for request_account_info.
+   info 2024-04-18 21:42:45.057       lsvc   main   8620 665031    1                    app.discovery - Starting.
+   info 2024-04-18 21:42:45.057       lsvc   main   8620 665031    1                  fiber.scheduler - Spawning root fiber 22 'discovery'.
+   info 2024-04-18 21:42:45.057       lsvc   main   8620 665031    1                             ancl - Skipping ANCL update. No public key configured.
+   info 2024-04-18 21:42:45.057       lsvc   main   8620 665031    1                      app.service - Account backend service status changed (0->1)
+   info 2024-04-18 21:42:45.057       lsvc   main   8620 665031   22                    app.discovery - Current Discovery revision: 0
+   info 2024-04-18 21:42:45.058       lsvc   main   8620 665031   22                    app.discovery - Joined multicast group 239.255.102.18:50001.
+   info 2024-04-18 21:42:45.058       lsvc   main   8620 665031   22                    app.discovery - Bound to port: 50001
+   info 2024-04-18 21:42:45.058       lsvc   main   8620 665031   22                anynet.udp_socket - Multicast loop option set to 0
+   info 2024-04-18 21:42:45.059       lsvc   main   8620 665031   22                    app.discovery - Discovery fiber started.
+  error 2024-04-18 21:42:45.065      front   wrk1   8619 665042         mac_app.helper_tool_interface - No bundle.
+   info 2024-04-18 21:42:45.166       lsvc   main   8620 665031    1                      app.service - License backend service status changed (0->1)
+warning 2024-04-18 21:42:45.167      front   wrk1   8619 665042                      mac_app.frontend - Dropping out of date license response.
+   info 2024-04-18 21:42:45.167      front   wrk1   8619 665042                   anymessage.provider - License changed. Requesting messages update.
+  error 2024-04-18 21:42:45.175      front   main   8619 664962         mac_app.helper_tool_interface - No bundle.
+   info 2024-04-18 21:42:47.126      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:47.127      front   main   8619 664962                             url_query - append
+   info 2024-04-18 21:42:49.149      front   main   8619 664962                           AppDelegate - Installation started.
+  error 2024-04-18 21:42:49.149      front   main   8619 664962         mac_app.helper_tool_interface - Can't connect to helper
+   info 2024-04-18 21:42:49.149      front   main   8619 664962                           AppDelegate - Helper existing: required:2.14
+   info 2024-04-18 21:42:49.149      front   main   8619 664962         mac_app.helper_tool_interface - *** Installing helper tool... ***
+   info 2024-04-18 21:42:54.185      front   main   8619 664962         mac_app.helper_tool_interface - Helper tool installation successeded
+   info 2024-04-18 21:42:54.185      front   main   8619 664962                           AppDelegate - Installing AnyDesk..
+   info 2024-04-18 21:42:54.505      front   main   8619 664962         mac_app.helper_tool_interface - Try to install anydesk
+   info 2024-04-18 21:42:54.505      front   main   8619 664962         mac_app.helper_tool_interface - Install anyDesk Bundle: /private/var/folders/bx/800hrwk908z_rmggbnl2gv1w0000gn/T/AppTranslocation/79703C90-4D8B-42DD-88A3-486A58763756/d/AnyDesk.app, sysconfig : /Users/dhwanitupadhyay/.anydesk, ad_namespace : anydesk - 
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031                       fiber.scheduler - Quitting scheduler (1).
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031                       fiber.scheduler - Quitting all fibers.
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 4 (parent: 1).
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031                       fiber.scheduler - Fiber 4 (parent: 1) terminated.
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031    6            anynet.connection_mgr - Connection manager fiber quit.
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031                       fiber.scheduler - Fiber 6 'connection_mgr' terminated.
+   info 2024-04-18 21:42:54.624       lsvc   main   8620 665031    7           anynet.main_relay_conn - Main relay connection closed.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031    7            anynet.connection_mgr - Forcing cleanup.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031                       fiber.scheduler - Fiber 7 'main_relay_conn' requested quit of fiber 21.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031    8              anynet.tcp_acceptor - Received quit.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031                       fiber.scheduler - Fiber 8 'tcp_acceptor' terminated.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031    9              anynet.tcp_acceptor - Received quit.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031                       fiber.scheduler - Fiber 9 'tcp_acceptor' terminated.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031   10                anynet.any_socket - Listen fiber stopped.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031                       fiber.scheduler - Fiber 10 terminated.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031   16                      app.service - 5 Unexpected: request_error_msg_t.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031   20                      fiber.fiber - Received quit.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031                       fiber.scheduler - Fiber 20 terminated.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031   21                      fiber.fiber - Received quit.
+   info 2024-04-18 21:42:54.625       lsvc   main   8620 665031                       fiber.scheduler - Fiber 21 terminated.
+   info 2024-04-18 21:42:54.626       lsvc   main   8620 665031   22                    app.discovery - Left multicast group 239.255.102.18:50001.
+   info 2024-04-18 21:42:54.626       lsvc   main   8620 665031   22                    app.discovery - Discovery fiber stopped.
+   info 2024-04-18 21:42:54.626       lsvc   main   8620 665031                       fiber.scheduler - Fiber 22 'discovery' terminated.
+   info 2024-04-18 21:42:54.626       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 5 'license_adapter' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 7 'main_relay_conn' terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031    5                      fib_service - Caught exception. quitting.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 5 'license_adapter' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 3 'notifications' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031    3                      fib_service - Caught exception. quitting.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 3 'notifications' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 2 (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 2 (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 13 'ancl' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031   13                      fib_service - Caught exception. quitting.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 13 'ancl' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031    1                      app.service - Service shutdown.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 11 'wol_service' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031   11                      fiber.fiber - Received quit.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 11 'wol_service' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 12 'invitation_service' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031   12                      fib_service - Caught exception. quitting.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 12 'invitation_service' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 14 'quiver_anynet_service' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 14 'quiver_anynet_service' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 requested quit of fiber 16 'ipc_connection' (parent: 1).
+   info 2024-04-18 21:42:54.627       lsvc   main   8620 665031                       fiber.scheduler - Fiber 16 'ipc_connection' (parent: 1) requested quit of fiber 17 'account_adapter' (parent: 16 'ipc_connection').
+   info 2024-04-18 21:42:54.628       lsvc   main   8620 665031   17                      fiber.fiber - Received quit.
+   info 2024-04-18 21:42:54.628       lsvc   main   8620 665031                       fiber.scheduler - Fiber 17 'account_adapter' (parent: 16 'ipc_connection') terminated.
+   info 2024-04-18 21:42:54.628       lsvc   main   8620 665031   16                      app.service - Fiber exit (ipc).
+   info 2024-04-18 21:42:54.628       lsvc   main   8620 665031                       fiber.scheduler - Fiber 16 'ipc_connection' (parent: 1) terminated.
+   info 2024-04-18 21:42:54.628       lsvc   main   8620 665031    1            anynet.connection_mgr - Connection manager shutdown.
+   info 2024-04-18 21:42:56.565       lsvc   main   8620 665031                       fiber.scheduler - Fiber 1 terminated.
+   info 2024-04-18 21:42:56.565       lsvc   main   8620 665031                       fiber.scheduler - All fibers terminated.
+   info 2024-04-18 21:42:56.565       lsvc   main   8620 665031                       fiber.scheduler - Scheduler stopped (1).
+   info 2024-04-18 21:42:56.566       lsvc   main   8620 665031                      main.run_service - Exiting

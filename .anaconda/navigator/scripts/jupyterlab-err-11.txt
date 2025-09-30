@@ -1,0 +1,501 @@
+[I 2024-08-10 11:11:22.502 ServerApp] Extension package aext_assistant took 0.1293s to import
+[I 2024-08-10 11:11:22.515 ServerApp] ****************** ENVIRONMENT Environment.PRODUCTION ******************
+[I 2024-08-10 11:11:22.516 ServerApp] ****************** ENVIRONMENT Environment.PRODUCTION ******************
+[W 2024-08-10 11:11:22.538 ServerApp] A `_jupyter_server_extension_points` function was not found in jupyter_lsp. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[W 2024-08-10 11:11:22.550 ServerApp] A `_jupyter_server_extension_points` function was not found in notebook_shim. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2024-08-10 11:11:23.474 ServerApp] Extension package panel.io.jupyter_server_extension took 0.9238s to import
+[I 2024-08-10 11:11:23.474 ServerApp] aext_assistant | extension was successfully linked.
+[I 2024-08-10 11:11:23.474 ServerApp] aext_core | extension was successfully linked.
+[I 2024-08-10 11:11:23.474 ServerApp] aext_panels | extension was successfully linked.
+[I 2024-08-10 11:11:23.474 ServerApp] aext_share_notebook | extension was successfully linked.
+[I 2024-08-10 11:11:23.474 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2024-08-10 11:11:23.476 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2024-08-10 11:11:23.479 ServerApp] jupyterlab | extension was successfully linked.
+[I 2024-08-10 11:11:23.481 ServerApp] notebook | extension was successfully linked.
+[I 2024-08-10 11:11:23.711 ServerApp] notebook_shim | extension was successfully linked.
+[I 2024-08-10 11:11:23.711 ServerApp] panel.io.jupyter_server_extension | extension was successfully linked.
+[I 2024-08-10 11:11:23.741 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2024-08-10 11:11:23.742 ServerApp] Registered aext_assistant server extension
+[I 2024-08-10 11:11:23.742 ServerApp] aext_assistant | extension was successfully loaded.
+[I 2024-08-10 11:11:23.742 ServerApp] Registered aext_core server extension
+[I 2024-08-10 11:11:23.742 ServerApp] aext_core | extension was successfully loaded.
+[I 2024-08-10 11:11:23.743 ServerApp] Registered aext_panels server extension
+[I 2024-08-10 11:11:23.743 ServerApp] aext_panels | extension was successfully loaded.
+[I 2024-08-10 11:11:23.743 ServerApp] Registered aext_share_notebook_server server extension
+[I 2024-08-10 11:11:23.743 ServerApp] aext_share_notebook | extension was successfully loaded.
+[I 2024-08-10 11:11:23.744 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2024-08-10 11:11:23.745 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2024-08-10 11:11:23.748 LabApp] JupyterLab extension loaded from /opt/anaconda3/lib/python3.12/site-packages/jupyterlab
+[I 2024-08-10 11:11:23.748 LabApp] JupyterLab application directory is /opt/anaconda3/share/jupyter/lab
+[I 2024-08-10 11:11:23.749 LabApp] Extension Manager is 'pypi'.
+[I 2024-08-10 11:11:23.750 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2024-08-10 11:11:23.752 ServerApp] notebook | extension was successfully loaded.
+[I 2024-08-10 11:11:23.752 ServerApp] panel.io.jupyter_server_extension | extension was successfully loaded.
+[I 2024-08-10 11:11:23.753 ServerApp] The port 8888 is already in use, trying another port.
+[I 2024-08-10 11:11:23.753 ServerApp] The port 8889 is already in use, trying another port.
+[I 2024-08-10 11:11:23.753 ServerApp] The port 8890 is already in use, trying another port.
+[I 2024-08-10 11:11:23.753 ServerApp] The port 8891 is already in use, trying another port.
+[I 2024-08-10 11:11:23.753 ServerApp] The port 8892 is already in use, trying another port.
+[I 2024-08-10 11:11:23.754 ServerApp] Serving notebooks from local directory: /Users/dhwanitupadhyay
+[I 2024-08-10 11:11:23.754 ServerApp] Jupyter Server 2.14.1 is running at:
+[I 2024-08-10 11:11:23.754 ServerApp] http://localhost:8795/lab?token=1891206d9224b9d6ee1ef27133e2823d331fd40faf9ada98
+[I 2024-08-10 11:11:23.754 ServerApp]     http://127.0.0.1:8795/lab?token=1891206d9224b9d6ee1ef27133e2823d331fd40faf9ada98
+[I 2024-08-10 11:11:23.754 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2024-08-10 11:11:23.756 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:///Users/dhwanitupadhyay/Library/Jupyter/runtime/jpserver-84278-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8795/lab?token=1891206d9224b9d6ee1ef27133e2823d331fd40faf9ada98
+        http://127.0.0.1:8795/lab?token=1891206d9224b9d6ee1ef27133e2823d331fd40faf9ada98
+[I 2024-08-10 11:11:23.783 ServerApp] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyright, python-language-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[W 2024-08-10 11:11:27.126 LabApp] Could not determine jupyterlab build status without nodejs
+[W 2024-08-10 11:11:27.369 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:11:27.371 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723284687206 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 160.31ms referer=http://localhost:8795/lab
+[W 2024-08-10 11:11:27.787 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:11:28.392 ServerApp] Kernel started: c9f0a122-38cb-48fb-87de-58ad9e15d5db
+[I 2024-08-10 11:11:28.393 ServerApp] Kernel started: 22af5cc6-1876-47a4-8c2a-e8647b7598be
+[I 2024-08-10 11:11:28.395 ServerApp] Kernel started: de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[I 2024-08-10 11:11:29.221 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:11:29.271 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:11:29.379 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:11:29.389 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:11:29.401 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 11:11:29.438 ServerApp] Got events for closed stream <zmq.eventloop.zmqstream.ZMQStream object at 0x14e7fbf80>
+[I 2024-08-10 11:17:05.798 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:11b8ba39-ecfc-4d13-a963-2253b685c759
+[I 2024-08-10 11:17:05.800 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:d995ebf8-b73b-4bc3-b6e7-c841dbd94611
+[I 2024-08-10 11:17:05.801 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:1a2e410f-e0a2-4040-b49c-6f14d8297d1e
+[W 2024-08-10 11:17:42.244 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:17:42.294 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:17:42.303 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:17:42.306 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[W 2024-08-10 11:17:42.345 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:17:42.347 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723285062321 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 19.83ms referer=http://localhost:8795/lab/tree/Downloads/diabetes/Diabetes%20Predictionon%20NN.ipynb?
+[I 2024-08-10 11:17:42.395 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:71d4462d-5e68-45f8-b156-5f81c64ff57e
+[I 2024-08-10 11:17:42.396 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:ca2d3444-539b-4bbb-8e7f-9757a03beb45
+[I 2024-08-10 11:17:42.396 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:ad3c3f3c-8546-43df-b046-b96a4e0facff
+[W 2024-08-10 11:17:42.722 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:17:43.149 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:17:43.151 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:17:43.154 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:18:00.721 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:507ef76c-efdc-4d7e-9164-299cff84ec65
+[I 2024-08-10 11:18:00.733 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:adb6a4a5-673b-4e2d-9fe6-3bb50495c685
+[I 2024-08-10 11:18:00.735 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:ef13d533-b576-425d-8868-cfc8ab95c948
+[W 2024-08-10 11:18:42.339 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:18:42.377 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:18:42.384 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:18:42.386 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 11:18:42.420 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:18:42.422 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723285122395 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 17.40ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 11:18:42.470 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:b30b76cc-11f0-49e8-a813-f08896a0fe26
+[I 2024-08-10 11:18:42.473 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:0f5e34f4-4d49-4fce-91d8-64bc5e1ad5f9
+[I 2024-08-10 11:18:42.473 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:6ac25d7d-03ec-4afc-a57f-b9f8c9e461f9
+[W 2024-08-10 11:18:42.688 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:18:43.297 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:18:43.301 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:18:43.305 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:19:57.340 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:6e35f0bf-f968-42ce-be0b-d4183e3c40c1
+[I 2024-08-10 11:19:57.343 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:343fb9a7-9fdf-4f2c-8a1e-1d084a69d53c
+[I 2024-08-10 11:19:57.349 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:1f305e8f-d865-43f9-aaa1-b73e54a9f2f8
+[W 2024-08-10 11:22:11.205 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:22:11.247 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:22:11.269 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:22:11.273 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[W 2024-08-10 11:22:11.295 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:22:11.297 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723285331260 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 20.91ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 11:22:11.339 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:309e7984-4cf2-4046-bca2-13dc1de31942
+[I 2024-08-10 11:22:11.352 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:dbfa0897-2729-4bd4-b4cf-1e2ce36b4362
+[I 2024-08-10 11:22:11.355 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:0fcca549-bd0d-4357-af4e-42b1f1875b9b
+[W 2024-08-10 11:22:11.597 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:22:12.014 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:22:12.017 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:22:12.021 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:22:28.130 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:2add7480-36fc-4c9b-9c48-5f7131941c62
+[I 2024-08-10 11:22:28.135 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:b5b2ee7f-fc0c-4ffd-841e-4541370f227a
+[I 2024-08-10 11:22:28.136 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:92814775-c66f-43e1-911f-f9d1552f0bdc
+[W 2024-08-10 11:27:42.247 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:27:42.302 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:27:42.306 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:27:42.313 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 11:27:42.357 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:27:42.360 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723285662329 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 19.80ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 11:27:42.395 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:a096c248-1f7a-4e28-94b0-084a87c57a79
+[I 2024-08-10 11:27:42.407 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:b1b2b1aa-ca26-4046-86d0-f0c7487d956b
+[I 2024-08-10 11:27:42.408 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:816bcd93-c6b0-4115-886c-c2fe89d8aac0
+[W 2024-08-10 11:27:42.692 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:27:43.182 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:27:43.185 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:27:43.187 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:27:54.057 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:f40c742d-d0c8-4639-82a4-d349cfdb3754
+[I 2024-08-10 11:27:54.067 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:51fd4a3f-98b4-42c9-ba4f-5276bab6c0a8
+[I 2024-08-10 11:27:54.089 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:bd4e6c03-5a3d-4484-9752-a75e6ca583b9
+[W 2024-08-10 11:28:27.557 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:28:27.598 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:28:27.602 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:28:27.604 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 11:28:27.642 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:28:27.645 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723285707609 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 18.71ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 11:28:27.697 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:26fa5f3c-109e-48e2-8763-7c7cb653f76f
+[I 2024-08-10 11:28:27.697 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:9430cee4-4ed9-4ec3-854c-25b1ecdd9017
+[I 2024-08-10 11:28:27.698 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:dc819ddc-9b48-48bc-8a72-e2b30ca9c043
+[W 2024-08-10 11:28:27.947 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:28:28.361 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:28:28.363 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:28:28.365 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:28:51.994 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:f2288e85-164d-4c2e-a917-517a7bf23180
+[I 2024-08-10 11:28:51.997 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:740160c6-1145-40d1-83e3-225267ff82cf
+[I 2024-08-10 11:28:52.002 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:d0b46fd2-7e17-4468-969e-a0d0ad801c1f
+[W 2024-08-10 11:29:08.059 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:29:08.100 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:29:08.103 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:29:08.109 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 11:29:08.144 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:29:08.145 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723285748115 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 16.17ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 11:29:08.186 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:f381ebc1-e273-4a1d-a42e-93d9fc8887c9
+[I 2024-08-10 11:29:08.187 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:96e83fe6-a60f-4fe1-bbc8-3a109683fc08
+[I 2024-08-10 11:29:08.188 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:e5697509-cc69-49c3-840a-2033d05a093e
+[W 2024-08-10 11:29:08.459 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:29:08.866 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:29:08.869 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:29:08.871 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:31:08.665 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-10 11:31:08.668 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:33:08.709 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-10 11:33:08.713 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:34:02.165 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:cd99dcf6-8930-4fde-bb3f-3b0b83972b22
+[I 2024-08-10 11:34:02.189 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:3619e1f3-01ce-4230-89b8-40dd56835f30
+[I 2024-08-10 11:34:02.192 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:0a059801-985b-40cc-a56f-d804a99c5a8c
+[W 2024-08-10 11:36:26.365 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 11:36:26.422 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:36:26.438 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:36:26.460 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 11:36:26.495 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 11:36:26.498 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723286186443 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 30.77ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 11:36:26.569 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:977560de-df5b-4712-aa49-7a99e1893e9a
+[I 2024-08-10 11:36:26.570 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:e9954676-6025-4e9f-bff2-744a6600832a
+[I 2024-08-10 11:36:26.576 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:dd19ccf8-3332-453a-9c83-8c226e5194cd
+[W 2024-08-10 11:36:26.890 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 11:36:27.908 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 11:36:27.911 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 11:36:27.913 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 11:37:13.270 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:2f18d4ec-6acc-4bba-bf2d-515da0c0b3d3
+[I 2024-08-10 11:37:13.271 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:78ebe921-2b80-4dc3-93d5-b99069302e69
+[I 2024-08-10 11:37:13.286 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:b121e5c8-6b08-4082-b707-7a33a54b87d0
+[W 2024-08-10 12:08:07.225 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:08:07.279 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:08:07.288 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:08:07.291 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[W 2024-08-10 12:08:07.335 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:08:07.336 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723288087310 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 18.35ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:08:07.391 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:7dd6fc11-29b0-4c51-951d-7dc910f7bc39
+[I 2024-08-10 12:08:07.393 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:fbde278f-f24e-44b1-a1b1-0a225d205bd8
+[I 2024-08-10 12:08:07.394 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:cafec186-2a87-4714-877f-6018ce08b1cb
+[W 2024-08-10 12:08:07.667 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:08:08.256 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:08:08.262 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:08:08.266 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:08:28.454 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:3c889138-5494-4561-a01e-27831506f2d4
+[I 2024-08-10 12:08:28.456 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:5c685206-6b67-475d-9b62-15f2351fc6ca
+[I 2024-08-10 12:08:28.468 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:8f0179b4-71dc-4ca9-808c-99126247972c
+[W 2024-08-10 12:11:49.111 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:11:49.150 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:11:49.154 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:11:49.159 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 12:11:49.187 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:11:49.190 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723288309163 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 17.46ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:11:49.234 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:5cfb0721-5e0d-4d92-9ba2-bfaaa350aa19
+[I 2024-08-10 12:11:49.235 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:9b639a35-d2cf-4078-a569-06103c325210
+[I 2024-08-10 12:11:49.236 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:628b634f-401d-4db5-9dfd-6de2fe27c58a
+[W 2024-08-10 12:11:49.500 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:11:49.889 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:11:49.892 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:11:49.894 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:19:06.926 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:eb858713-6174-4d1e-932e-32874cba3948
+[I 2024-08-10 12:19:06.933 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:ce6c838f-222b-4f62-91cf-13cdd0a46b7e
+[I 2024-08-10 12:19:06.935 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:caeecd59-d378-42b1-bd39-e1178f549b0b
+[W 2024-08-10 12:19:36.092 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:19:36.162 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:19:36.167 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:19:36.170 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 12:19:36.198 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:19:36.201 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723288776150 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 29.15ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:19:36.254 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:bf7b86f8-2732-4dae-ace4-da17556971e2
+[I 2024-08-10 12:19:36.255 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:2270e4ca-b181-43cf-afc9-c7e9693421ee
+[I 2024-08-10 12:19:36.256 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:05b1191d-19a7-4cad-9086-d4308a111a17
+[W 2024-08-10 12:19:36.475 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:19:37.034 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:19:37.038 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:19:37.040 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:19:54.157 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:e31a6b58-b31f-4df2-8be1-fa79895b2732
+[I 2024-08-10 12:19:54.159 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:baef6e00-09c7-4ccb-96e0-01c1ee199efe
+[I 2024-08-10 12:19:54.175 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:3647cf12-7412-4085-98b9-7adbf18ed323
+[W 2024-08-10 12:20:37.639 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:20:37.675 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:20:37.680 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:20:37.683 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 12:20:37.720 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:20:37.722 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723288837696 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 14.51ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:20:37.757 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:00ea5cf0-f77c-4c2a-8afc-b2563d00b2cb
+[I 2024-08-10 12:20:37.777 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:34117d1e-1fc8-4ea3-b019-9c63d792cf0c
+[I 2024-08-10 12:20:37.778 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:9c85e53e-6ea4-43a1-b9c3-bffb360e0d3f
+[W 2024-08-10 12:20:37.987 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:20:38.502 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:20:38.512 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:20:38.514 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:21:36.998 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:0d9e70e4-ad6d-4ab2-8a87-f4c355a7fc8d
+[I 2024-08-10 12:21:36.999 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:a16c3ed2-dd3e-458f-a6e3-0dc09208754e
+[I 2024-08-10 12:21:37.000 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:f385fc6f-0e35-4d7a-89df-81670fb9ab3c
+[W 2024-08-10 12:28:30.593 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:28:30.632 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:28:30.638 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:28:30.641 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 12:28:30.670 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:28:30.672 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723289310647 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 17.16ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:28:30.713 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:ba7ab2b0-4af0-4e26-8150-635b4806ae74
+[I 2024-08-10 12:28:30.714 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:bba07f5b-7a5d-4323-937d-fe05758c70ec
+[I 2024-08-10 12:28:30.716 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:2ec66e8a-b48c-4c5d-8cec-70922a5e689e
+[W 2024-08-10 12:28:30.953 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:28:31.484 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:28:31.488 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:28:31.495 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:28:53.183 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:1fa23745-e523-4d3c-9fa7-dd2869ba87c8
+[I 2024-08-10 12:28:53.188 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:1676bd77-469b-463e-9a88-b657a343458e
+[I 2024-08-10 12:28:53.189 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:f8e37175-3950-4ddb-8e62-b8e7b5ab1017
+[W 2024-08-10 12:31:28.268 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:31:28.328 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:31:28.332 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:31:28.336 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[W 2024-08-10 12:31:28.356 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:31:28.357 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723289488321 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 18.82ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:31:28.409 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:411c6bd8-7c69-4052-8b15-c5695ac91124
+[I 2024-08-10 12:31:28.409 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:8af1e74c-d437-48eb-918c-3e7fcb402547
+[I 2024-08-10 12:31:28.410 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:74c19d29-feec-4d54-9f56-bd4d3ab52b25
+[W 2024-08-10 12:31:28.640 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:31:29.119 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:31:29.124 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:31:29.129 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:32:06.467 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:174825dd-1852-43cf-99f2-e7548b0a4ef3
+[I 2024-08-10 12:32:06.478 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:ce3b2fe9-feae-404f-ad59-5e0692fd0d22
+[I 2024-08-10 12:32:06.478 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:e67aa6a2-268a-4631-be77-068579db5706
+[W 2024-08-10 12:33:56.189 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-10 12:33:56.231 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:33:56.239 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:33:56.242 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-10 12:33:56.279 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-10 12:33:56.281 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723289636248 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 21.77ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-10 12:33:56.332 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:e194b00e-bede-4f31-b4a9-b723480d7493
+[I 2024-08-10 12:33:56.336 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:fe63518c-0ed5-445c-9bf7-f471deb9f765
+[I 2024-08-10 12:33:56.336 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:2f84c264-93ca-4b2c-8358-7fc8fb6884bb
+[W 2024-08-10 12:33:56.595 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:33:56.989 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-10 12:33:56.994 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-10 12:33:56.996 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-10 12:39:56.678 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-10 12:39:56.680 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-10 12:40:56.347 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:ce5df754-5acb-4b79-9b96-17faeb16b451
+[I 2024-08-10 12:40:56.350 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:0ccae912-9122-4eeb-b4c7-6a20da74855b
+[I 2024-08-10 12:40:56.350 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:30533c4b-36c8-41e1-9eda-9a7454b948ad
+[W 2024-08-12 10:33:45.212 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-12 10:33:45.264 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-12 10:33:45.272 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-12 10:33:45.275 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-12 10:33:45.337 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-12 10:33:45.341 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723455225283 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 50.38ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-12 10:33:45.420 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:1f869d57-a6e5-456b-9547-49cfc3249d34
+[I 2024-08-12 10:33:45.422 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:43179f7b-253f-4e87-a2ed-e67debc93521
+[I 2024-08-12 10:33:45.651 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:df9a7b92-27ec-41d7-9b4f-3946d524da97
+[W 2024-08-12 10:33:45.752 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-12 10:33:46.178 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-12 10:33:46.180 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-12 10:33:46.183 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-12 10:45:46.301 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-12 10:45:46.305 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-12 10:47:46.352 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-12 10:47:46.353 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-12 10:49:46.528 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-12 10:49:46.532 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-12 10:51:46.691 ServerApp] Saving file at /Downloads/diabetes/Diabetes Predictionon NN.ipynb
+[W 2024-08-12 10:51:46.694 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-12 10:58:52.090 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:bc4cf436-1dd4-4a8a-a8d9-849e6fbce038
+[I 2024-08-12 10:58:52.096 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:b7bb5e73-b621-4027-9502-03896f71b3c1
+[I 2024-08-12 10:58:52.097 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:c526d3b3-310b-4b2b-8137-a7736af85ca0
+[W 2024-08-12 11:13:37.324 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-12 11:13:37.380 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-12 11:13:37.394 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-12 11:13:37.396 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[W 2024-08-12 11:13:37.433 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-12 11:13:37.437 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723457617402 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 23.45ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-12 11:13:37.491 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:5844a828-dc05-431d-868b-81b3c7f5e6ff
+[I 2024-08-12 11:13:37.492 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:bb6908fc-bc53-4d22-a09f-f443ba2fda5f
+[I 2024-08-12 11:13:37.493 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:3973ec3f-92c0-4b0b-9353-c1f2791d3a4d
+[W 2024-08-12 11:13:37.827 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-12 11:13:38.355 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-12 11:13:38.358 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-12 11:13:38.361 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-12 12:53:17.829 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:aa3ff44c-3ba7-40df-ac3d-80ee1929057d
+[I 2024-08-12 12:53:17.845 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:90a32532-918f-4246-867b-ade1d7fced03
+[I 2024-08-12 12:53:17.857 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:edd919bd-48a3-45e3-a51e-469d7451a372
+[W 2024-08-13 09:14:12.840 LabApp] Could not determine jupyterlab build status without nodejs
+[I 2024-08-13 09:14:12.893 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-13 09:14:12.905 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-13 09:14:12.913 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[W 2024-08-13 09:14:12.972 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-13 09:14:12.978 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723536852913 (5b9404f1f5b94a1f981b6257dc04f2e7@::1) 50.71ms referer=http://localhost:8795/lab/tree/Downloads/diabetes
+[I 2024-08-13 09:14:13.088 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:b82151f0-0c96-4477-ae55-ff5a429b4426
+[I 2024-08-13 09:14:13.089 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:f5cd8c03-2e6c-4072-accc-740d3ad634e7
+[I 2024-08-13 09:14:13.090 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:8e74b725-b5fb-4e4c-8b19-7544a16e4ddf
+[W 2024-08-13 09:14:13.347 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-13 09:14:13.809 ServerApp] Connecting to kernel de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1.
+[I 2024-08-13 09:14:13.812 ServerApp] Connecting to kernel c9f0a122-38cb-48fb-87de-58ad9e15d5db.
+[I 2024-08-13 09:14:13.815 ServerApp] Connecting to kernel 22af5cc6-1876-47a4-8c2a-e8647b7598be.
+[I 2024-08-13 09:55:45.909 ServerApp] Starting buffering for de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1:72407b59-dca6-4c89-b5c9-ab0c51aab479
+[I 2024-08-13 09:55:45.917 ServerApp] Starting buffering for c9f0a122-38cb-48fb-87de-58ad9e15d5db:a01629ad-7a29-485f-a48f-745ab73d5b0c
+[I 2024-08-13 09:55:45.918 ServerApp] Starting buffering for 22af5cc6-1876-47a4-8c2a-e8647b7598be:321ef0d6-8d91-4d70-bfe9-ae785389175b
+[C 2024-08-22 10:31:04.783 ServerApp] received signal 15, stopping
+[I 2024-08-22 10:31:05.171 ServerApp] Shutting down 10 extensions
+[I 2024-08-22 10:31:05.491 ServerApp] Shutting down 3 kernels
+[I 2024-08-22 10:31:05.912 ServerApp] Kernel shutdown: 22af5cc6-1876-47a4-8c2a-e8647b7598be
+[I 2024-08-22 10:31:06.106 ServerApp] Kernel shutdown: de4d521d-ea17-42d7-abfd-3a1bcaf6c1f1
+[I 2024-08-22 10:31:06.184 ServerApp] Kernel shutdown: c9f0a122-38cb-48fb-87de-58ad9e15d5db

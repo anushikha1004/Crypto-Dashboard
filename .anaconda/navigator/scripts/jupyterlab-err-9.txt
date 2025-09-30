@@ -1,0 +1,95 @@
+[I 2024-08-08 15:05:42.005 ServerApp] Extension package aext_assistant took 0.1457s to import
+[I 2024-08-08 15:05:42.022 ServerApp] ****************** ENVIRONMENT Environment.PRODUCTION ******************
+[I 2024-08-08 15:05:42.023 ServerApp] ****************** ENVIRONMENT Environment.PRODUCTION ******************
+[W 2024-08-08 15:05:42.043 ServerApp] A `_jupyter_server_extension_points` function was not found in jupyter_lsp. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[W 2024-08-08 15:05:42.050 ServerApp] A `_jupyter_server_extension_points` function was not found in notebook_shim. Instead, a `_jupyter_server_extension_paths` function was found and will be used for now. This function name will be deprecated in future releases of Jupyter Server.
+[I 2024-08-08 15:05:42.925 ServerApp] Extension package panel.io.jupyter_server_extension took 0.8746s to import
+[I 2024-08-08 15:05:42.926 ServerApp] aext_assistant | extension was successfully linked.
+[I 2024-08-08 15:05:42.926 ServerApp] aext_core | extension was successfully linked.
+[I 2024-08-08 15:05:42.926 ServerApp] aext_panels | extension was successfully linked.
+[I 2024-08-08 15:05:42.926 ServerApp] aext_share_notebook | extension was successfully linked.
+[I 2024-08-08 15:05:42.926 ServerApp] jupyter_lsp | extension was successfully linked.
+[I 2024-08-08 15:05:42.928 ServerApp] jupyter_server_terminals | extension was successfully linked.
+[I 2024-08-08 15:05:42.931 ServerApp] jupyterlab | extension was successfully linked.
+[I 2024-08-08 15:05:42.933 ServerApp] notebook | extension was successfully linked.
+[I 2024-08-08 15:05:43.126 ServerApp] notebook_shim | extension was successfully linked.
+[I 2024-08-08 15:05:43.126 ServerApp] panel.io.jupyter_server_extension | extension was successfully linked.
+[I 2024-08-08 15:05:43.152 ServerApp] notebook_shim | extension was successfully loaded.
+[I 2024-08-08 15:05:43.153 ServerApp] Registered aext_assistant server extension
+[I 2024-08-08 15:05:43.153 ServerApp] aext_assistant | extension was successfully loaded.
+[I 2024-08-08 15:05:43.153 ServerApp] Registered aext_core server extension
+[I 2024-08-08 15:05:43.153 ServerApp] aext_core | extension was successfully loaded.
+[I 2024-08-08 15:05:43.154 ServerApp] Registered aext_panels server extension
+[I 2024-08-08 15:05:43.154 ServerApp] aext_panels | extension was successfully loaded.
+[I 2024-08-08 15:05:43.154 ServerApp] Registered aext_share_notebook_server server extension
+[I 2024-08-08 15:05:43.154 ServerApp] aext_share_notebook | extension was successfully loaded.
+[I 2024-08-08 15:05:43.155 ServerApp] jupyter_lsp | extension was successfully loaded.
+[I 2024-08-08 15:05:43.156 ServerApp] jupyter_server_terminals | extension was successfully loaded.
+[I 2024-08-08 15:05:43.159 LabApp] JupyterLab extension loaded from /opt/anaconda3/lib/python3.12/site-packages/jupyterlab
+[I 2024-08-08 15:05:43.159 LabApp] JupyterLab application directory is /opt/anaconda3/share/jupyter/lab
+[I 2024-08-08 15:05:43.159 LabApp] Extension Manager is 'pypi'.
+[I 2024-08-08 15:05:43.160 ServerApp] jupyterlab | extension was successfully loaded.
+[I 2024-08-08 15:05:43.162 ServerApp] notebook | extension was successfully loaded.
+[I 2024-08-08 15:05:43.163 ServerApp] panel.io.jupyter_server_extension | extension was successfully loaded.
+[I 2024-08-08 15:05:43.163 ServerApp] The port 8888 is already in use, trying another port.
+[I 2024-08-08 15:05:43.163 ServerApp] The port 8889 is already in use, trying another port.
+[I 2024-08-08 15:05:43.164 ServerApp] The port 8890 is already in use, trying another port.
+[I 2024-08-08 15:05:43.164 ServerApp] The port 8891 is already in use, trying another port.
+[I 2024-08-08 15:05:43.164 ServerApp] The port 8892 is already in use, trying another port.
+[I 2024-08-08 15:05:43.165 ServerApp] Serving notebooks from local directory: /Users/dhwanitupadhyay
+[I 2024-08-08 15:05:43.165 ServerApp] Jupyter Server 2.14.1 is running at:
+[I 2024-08-08 15:05:43.165 ServerApp] http://localhost:8854/lab?token=7a5780faac9e0b758b7bd773d2d1463fb6852362041b2e38
+[I 2024-08-08 15:05:43.165 ServerApp]     http://127.0.0.1:8854/lab?token=7a5780faac9e0b758b7bd773d2d1463fb6852362041b2e38
+[I 2024-08-08 15:05:43.165 ServerApp] Use Control-C to stop this server and shut down all kernels (twice to skip confirmation).
+[C 2024-08-08 15:05:43.167 ServerApp] 
+    
+    To access the server, open this file in a browser:
+        file:///Users/dhwanitupadhyay/Library/Jupyter/runtime/jpserver-81123-open.html
+    Or copy and paste one of these URLs:
+        http://localhost:8854/lab?token=7a5780faac9e0b758b7bd773d2d1463fb6852362041b2e38
+        http://127.0.0.1:8854/lab?token=7a5780faac9e0b758b7bd773d2d1463fb6852362041b2e38
+[I 2024-08-08 15:05:43.200 ServerApp] Skipped non-installed server(s): bash-language-server, dockerfile-language-server-nodejs, javascript-typescript-langserver, jedi-language-server, julia-language-server, pyright, python-language-server, r-languageserver, sql-language-server, texlab, typescript-language-server, unified-language-server, vscode-css-languageserver-bin, vscode-html-languageserver-bin, vscode-json-languageserver-bin, yaml-language-server
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[W 2024-08-08 15:05:46.506 LabApp] Could not determine jupyterlab build status without nodejs
+[W 2024-08-08 15:05:46.690 ServerApp] wrote error: 'Forbidden'
+    Traceback (most recent call last):
+      File "/opt/anaconda3/lib/python3.12/site-packages/tornado/web.py", line 1790, in _execute
+        result = await result
+                 ^^^^^^^^^^^^
+      File "/opt/anaconda3/lib/python3.12/site-packages/aext_assistant_server/handlers.py", line 117, in get
+        raise HTTPError(403, reason="missing nucleus_token")
+    tornado.web.HTTPError: HTTP 403: missing nucleus_token
+[W 2024-08-08 15:05:46.694 ServerApp] 403 GET /aext_assistant_server/nucleus_token?1723125946588 (e5e977355ec941f38715b1ec1bee4327@::1) 101.67ms referer=http://localhost:8854/lab
+[W 2024-08-08 15:05:47.173 ServerApp] Notebook Downloads/diabetes/Diabetes Predictionon NN.ipynb is not trusted
+[I 2024-08-08 15:05:47.803 ServerApp] Kernel started: df27cc64-a101-4e7e-91bb-1d3535e4ec46
+[I 2024-08-08 15:05:47.810 ServerApp] Kernel started: 0893d641-7b98-4b39-83c7-5dfcbd581dac
+[I 2024-08-08 15:05:47.818 ServerApp] Kernel started: 49ee4f4c-4d4c-4539-b350-51ef8bf2e301
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+0.00s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+[I 2024-08-08 15:05:48.617 ServerApp] Connecting to kernel 0893d641-7b98-4b39-83c7-5dfcbd581dac.
+[I 2024-08-08 15:05:48.650 ServerApp] Connecting to kernel df27cc64-a101-4e7e-91bb-1d3535e4ec46.
+[I 2024-08-08 15:05:48.801 ServerApp] Connecting to kernel 49ee4f4c-4d4c-4539-b350-51ef8bf2e301.
+[I 2024-08-08 15:05:48.805 ServerApp] Connecting to kernel 49ee4f4c-4d4c-4539-b350-51ef8bf2e301.
+[I 2024-08-08 15:05:48.809 ServerApp] Connecting to kernel 49ee4f4c-4d4c-4539-b350-51ef8bf2e301.
+[I 2024-08-10 11:06:29.048 ServerApp] Starting buffering for 0893d641-7b98-4b39-83c7-5dfcbd581dac:d00acb78-7a77-4389-a4ce-5a11375e626f
+[I 2024-08-10 11:06:29.071 ServerApp] Starting buffering for 49ee4f4c-4d4c-4539-b350-51ef8bf2e301:f4055ace-f33d-4f20-8efb-f646c9ccf3d1
+[I 2024-08-10 11:06:29.077 ServerApp] Starting buffering for df27cc64-a101-4e7e-91bb-1d3535e4ec46:b4deb439-34ec-49c3-b49c-b3fa68e0b251
+[C 2024-08-22 10:31:04.786 ServerApp] received signal 15, stopping
+[I 2024-08-22 10:31:05.453 ServerApp] Shutting down 10 extensions
+[I 2024-08-22 10:31:05.514 ServerApp] Shutting down 3 kernels
+[I 2024-08-22 10:31:05.586 ServerApp] Kernel shutdown: df27cc64-a101-4e7e-91bb-1d3535e4ec46
+[I 2024-08-22 10:31:05.990 ServerApp] Kernel shutdown: 0893d641-7b98-4b39-83c7-5dfcbd581dac
+[I 2024-08-22 10:31:06.028 ServerApp] Kernel shutdown: 49ee4f4c-4d4c-4539-b350-51ef8bf2e301
