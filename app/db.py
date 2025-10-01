@@ -2,7 +2,7 @@ import sqlite3
 from typing import List, Dict, Any
 from pathlib import Path
 DB_FILE = Path(__file__).parent.parent / "crypto_dashboard.db" 
-
+DB_FILE_PATH = "crypto_dashboard_data/crypto_dashboard.db"
 def get_db_connection():
     conn = sqlite3.connect(DB_FILE)
     conn.row_factory = sqlite3.Row 

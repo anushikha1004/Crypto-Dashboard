@@ -1,25 +1,27 @@
-## Crypto Dashboard API
+# Real-Time Crypto Dashboard API
 
-A high-performance real-time dashboard and REST API built with FastAPI, Starlette, and an in-memory caching system.
+This project delivers a high-performance, real-time cryptocurrency dashboard and API built on FastAPI and Asyncio. It features WebSocket streaming, in-memory caching, SQL persistence for historical data, and an interactive frontend dashboard utilizing Chart.js.
 
-This project fetches and displays real-time cryptocurrency prices (BTC, ETH, cUSD) and DeFi Total Value Locked (TVL) data, featuring a real-time price feed via WebSockets.
 
-## Features
+# Setup and Installation
+This application is designed to run in a Dockerized environment.
 
-* Real-Time Prices: WebSocket endpoint `/ws/prices` provides price updates every 5 seconds.
-* API Endpoints: REST endpoints for latest prices, historical data, and DeFi TVL lookup.
-* Caching: In-memory caching respects external API rate limits (e.g., CoinGecko).
-* Database: SQLite persistence for historical price data.
-* Dashboard: Simple, responsive frontend using Jinja2 templates.
+# Prerequisites
+Python 3.10+
+Docker and Docker Compose installed.
 
-## Project Setup
 
-### Prerequisites
+# Create and activate a virtual environment:**
+    python -m venv venv
+    source venv/bin/activate  # On Windows, use: .\venv\Scripts\activate
+    
 
-* Python 3.10+
-* `pip` and `venv` (or equivalent environment manager like Poetry/Conda)
+# Install dependencies:
+    pip install -r requirements.txt
 
-### 1. Clone the Repository 
-git clone <your-repo-url> crypto-dashboard
+# Run the application
+    uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 
-cd crypt-dashboard
+# Access the Dashboard:
+Open your browser to: http://localhost:8000/
+

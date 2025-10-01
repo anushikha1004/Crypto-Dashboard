@@ -1,0 +1,30 @@
+
+INFO:     Started server process [1]
+
+INFO:     Waiting for application startup.
+
+INFO:     Application startup complete.
+
+INFO:     Uvicorn running on http://0.0.0.0:8000⁠ (Press CTRL+C to quit)
+
+INFO:     172.18.0.1:59892 - "GET / HTTP/1.1" 200 OK
+
+INFO:     172.18.0.1:59902 - "WebSocket /ws/prices" [accepted]
+
+INFO:     connection open
+
+INFO:     172.18.0.1:59908 - "WebSocket /ws/prices" [accepted]
+
+INFO:     connection open
+
+INFO: Streaming price update sent.
+
+INFO: Streaming price update sent.
+
+INFO: Successfully fetched and cached 7 days of data for BTC.
+
+INFO:     172.18.0.1:59892 - "GET /prices/BTC?start_date=2025-09-24&end_date=2025-10-01 HTTP/1.1" 200 OK
+
+INFO: Streaming price update sent.
+
+INFO: Streaming price update sent.

@@ -16,7 +16,7 @@ COIN_ID_MAP = {
     "BTC": "bitcoin",
     "ETH": "ethereum",
 }
-#function for TVL fetching with retries
+#function TVL fetching with retries
 async def _fetch_tvl_with_retries(protocol_name: str, max_retries: int = 3) -> Dict[str, Any]:
     url = f"{DEFILLAMA_BASE_URL}/protocol/{protocol_name.lower()}"
     last_error_detail = ""
@@ -27,7 +27,6 @@ async def _fetch_tvl_with_retries(protocol_name: str, max_retries: int = 3) -> D
                 response = await client.get(url)
                 response.raise_for_status()
                 data = response.json()
-
                 current_tvl = data.get('tvl') 
                 if not current_tvl:
                     current_tvl = data.get('currentChainTvls', {}).get('Total', None)
@@ -51,7 +50,6 @@ async def _fetch_tvl_with_retries(protocol_name: str, max_retries: int = 3) -> D
                     raise APIFetchError(f"TVL value is not a valid number after extraction: {current_tvl}") from e
 
                 tvl_value = float(current_tvl)
-
                 tvl_data = {
                     "protocol": data.get("name", protocol_name),
                     "tvl_usd": str(tvl_value),
@@ -81,7 +79,6 @@ async def fetch_tvl(protocol_name: str) -> Dict[str, Any]:
     cached_data = get_cached_data(cache_key)
     if cached_data:
         return cached_data
-    
     try:
         data = await _fetch_tvl_with_retries(protocol_name)
         set_cached_data(cache_key, data)
@@ -106,8 +103,6 @@ async def fetch_latest_price(symbol: str) -> Dict[str, Any]:
     cached_data = get_cached_data(cache_key)
     if cached_data:
         return cached_data
-
-    #Handle Mock Price
     if symbol_upper == "CUSD":
         current_time = int(time.time())
         mock_price = {
@@ -157,59 +152,95 @@ async def fetch_latest_price(symbol: str) -> Dict[str, Any]:
         raise APIFetchError(f"CoinGecko API failed with status code {e.response.status_code}. Detail: {e.response.text}")
     except Exception as e:
         raise APIFetchError(f"API request failed: {e}")
-
-async def fetch_historical_prices(symbol: str) -> List[Dict[str, Any]]:
+    
+#function  for historical price data
+async def fetch_historical_prices(
+    symbol: str, 
+    start_date: str = None, 
+    end_date: str = None
+) -> List[Dict[str, Any]]:
+   
     symbol_upper = symbol.upper()
     coin_id = COIN_ID_MAP.get(symbol_upper)
     
     if not coin_id:
         raise APIFetchError(f"CoinGecko ID not found for symbol '{symbol_upper}'.")
-
-    #check database cache
     db_data = get_historical_prices_from_db(symbol)
-    
-    #Define freshness check
     one_hour_ago = int((datetime.now() - timedelta(hours=1)).timestamp())
-    
+    data_to_filter = []
+
     if db_data:
         latest_db_timestamp = db_data[-1]['timestamp']
         if latest_db_timestamp > one_hour_ago:
-            return db_data
-
-    #Fetch from External API
-    url = f"{COINGECKO_BASE_URL}/coins/{coin_id}/market_chart"
-    
-    try:
-        async with httpx.AsyncClient(timeout=15) as client:
-            response = await client.get(
-                url,
-                params={
-                    "vs_currency": "usd",
-                    "days": 7
-                }
-            )
-            response.raise_for_status()
-            data = response.json()
-
-            prices_data = data.get('prices', [])
+            data_to_filter = db_data
+            print(f"INFO: Returning fresh historical data from DB for {symbol}.")
+        else:
+            data_to_filter = db_data
             
-            if not prices_data:
-                raise APIFetchError(f"No historical price data found for {coin_id}.")
-
-            historical_list = []
-            for timestamp_ms, price in prices_data:
-                timestamp_s = int(timestamp_ms / 1000) 
+    if not data_to_filter or latest_db_timestamp <= one_hour_ago:
+        url = f"{COINGECKO_BASE_URL}/coins/{coin_id}/market_chart"
+        try:
+            async with httpx.AsyncClient(timeout=15) as client:
+                response = await client.get(
+                    url,
+                    params={
+                        "vs_currency": "usd",
+                        "days": 7
+                    }
+                )
+                response.raise_for_status()
+                data = response.json()
+                prices_data = data.get('prices', [])
                 
-                historical_list.append({
-                    "timestamp": timestamp_s,
-                    "price_usd": round(price, 8) 
-                })
-            save_historical_prices(symbol, historical_list)
-            
-            return historical_list
+                if not prices_data:
+                    raise APIFetchError(f"No historical price data found for {coin_id} from API.")
 
-    except httpx.HTTPStatusError as e:
-        if db_data:
-            print(f"Warning: API failed, returning stale data from DB for {symbol}")
-            return db_data
-        raise APIFetchError(f"CoinGecko API failed with status code {e.response.status_code}. Detail: {e.response.text}")
+                historical_list = []
+                for timestamp_ms, price in prices_data:
+                    timestamp_s = int(timestamp_ms / 1000) 
+                    historical_list.append({
+                        "timestamp": timestamp_s,
+                        "price_usd": round(price, 8) 
+                    })
+                save_historical_prices(symbol, historical_list)
+                data_to_filter = historical_list
+                print(f"INFO: Successfully fetched and cached 7 days of data for {symbol}.")
+
+        except httpx.HTTPStatusError as e:
+            if db_data:
+                print(f"Warning: API failed ({e.response.status_code}), returning stale data from DB for {symbol}")
+                data_to_filter = db_data
+            else:
+                 raise APIFetchError(f"CoinGecko API failed with status code {e.response.status_code}. Detail: {e.response.text}")
+        except Exception as e:
+             if db_data:
+                print(f"Warning: API failed ({e}), returning stale data from DB for {symbol}")
+                data_to_filter = db_data
+             else:
+                raise APIFetchError(f"API fetch failed unexpectedly: {e}")
+
+    start_ts = None
+    end_ts = None
+    try:
+        if start_date:
+            dt = datetime.strptime(start_date, "%Y-%m-%d")
+            start_ts = int(dt.timestamp())
+        if end_date:
+            dt = datetime.strptime(end_date, "%Y-%m-%d")
+            dt = dt.replace(hour=23, minute=59, second=59)
+            end_ts = int(dt.timestamp())
+    except ValueError:
+        raise APIFetchError("Invalid date format. Use YYYY-MM-DD.")
+        
+    filtered_data = []
+    for record in data_to_filter:
+        ts = record['timestamp']
+        is_after_start = start_ts is None or ts >= start_ts
+        is_before_end = end_ts is None or ts <= end_ts
+        if is_after_start and is_before_end:
+            filtered_data.append(record)
+            
+    if not filtered_data and (start_date or end_date):
+        pass
+
+    return filtered_data
