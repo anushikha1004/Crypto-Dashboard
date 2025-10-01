@@ -11,7 +11,7 @@ Python 3.10+
 Docker and Docker Compose installed.
 
 
-# Create and activate a virtual environment:**
+# Create and activate a virtual environment:
     python -m venv venv
     source venv/bin/activate  # On Windows, use: .\venv\Scripts\activate
     
